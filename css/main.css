@@ -7,12 +7,29 @@ body {
     margin: 0px;
 }
 
+/* id selectors */
 #homeNav {
     background-color: #008A00;
 }
 #homeFooter {
     background-color: #008A00;
 }
+
+/* misc classes */
+
+.georgia{
+    font-family: georgia, serif;
+}
+
+.garamond{
+    font-family: garamond, georgia, serif;
+}
+
+.centred{
+    text-align: center;
+}
+
+/* classes for specific items */
 
 .homeArticle {
     margin: 12px;
