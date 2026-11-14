@@ -1,6 +1,6 @@
 /*
-C1 - #008A00
-C2 - #C75300
+C1 - #008A00 - Green
+C2 - #C75300 - Orange
 */
 
 body {
@@ -8,12 +8,7 @@ body {
 }
 
 /* id selectors */
-#homeNav {
-    background-color: #008A00;
-}
-#homeFooter {
-    background-color: #008A00;
-}
+
 
 /* misc classes */
 
@@ -36,4 +31,9 @@ body {
     padding: 12px;
 
     border: 1px solid black;
+}
+
+.bar {
+    background-color: #008A00;
+    padding: 12px 22px;
 }
