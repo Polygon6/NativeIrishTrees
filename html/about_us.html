@@ -7,12 +7,12 @@
 </head>
 <body>
     <nav class="bar">
-        <a href="index.html">home</a>
-        <a href="about_us.html">about us</a>
+        <a class="georgia" href="index.html">home</a>
+        <a class="georgia" href="about_us.html">about us</a>
     </nav>
 
     <header>
-        <h1 class="centred">Our mission</h1>
+        <h1 class="centred garamond">Our mission</h1>
     </header>
 
     <main>
@@ -25,16 +25,38 @@
         </article>
     </main>
 
-    <form>
-        <h2 class="centred">Help our cause by donating</h2>
+    <form method="POST" action="mailto:donations@NativeIrishTrees.com" enctype="text/plain">
+        <h2 class="centred garamond">Help our cause by donating</h2>
 
-        <label for="card_number">Card Number: </label> <input type="text" name="card_number" id="card_number"> <br>
+        <div class="georgia">
+            <label class="formLabel" for="phone_number">Phone Number: </label>                  <input type="text" name="phone_number" id="phone_number" value="+353 "> <br>
+            <label class="formLabel" for="card_number">Card Number: </label>                    <input type="text" name="card_number" id="card_number"> <br>
+            <label class="formLabel" for="cvc">CVC: </label>                                    <input type="number" name="cvc" id="cvc"> <br>
+            <label class="formLabel" for="expiry_date">Expiry Date: </label>                    <input type="date" name="expiry_date" id="expiry_date"> <br>
+            <label class="formLabel" for="amount">Amount: </label>                              <p class="inline">&euro;</p> <input type="number" name="amount" id="amount"  min="1"> <br>
+            <label class="formLabel" for="updates">Recieve monthly updates about us: </label>   <input type="checkbox" name="updates" id="updates"> <br>
 
-        <div class="centred"> <input type="submit" value="Donate" id="donate"> <input type="reset" value="Cancle" id="cancle"> </div>
+            <p class="formSpacer">Card Type: </p>                                               <input type="radio" name="cardType" id="cardType"> <label for="cardType">Visa</label> <br>
+            <p class="formSpacer"></p>                                                          <input type="radio" name="cardType" id="cardType"> <label for="cardType">Mastercard</label> <br>
+
+            <label class="formLabel" for="reason">(Optional Survey) Why are you donating?</label>
+            <select name="reason" id="reason">
+                <option>Helping the environment by helping us spread awareness</option>
+                <option>Support the free sharing of information</option>
+                <option>Appreciation of our website</option>
+                <option>Other</option>
+            </select> <br>
+
+            <label class="formLabel" for="message">(Optional) Leave us a message about features we could implement: </label>
+            <input type="text" name="message" id="message"> <br>
+
+            <br>
+            <div class="centred"> <input type="reset" value="Cancle" id="cancle"> <input type="submit" value="Donate" id="donate"> </div>
+        </div>
     </form>
 
     <footer class="bar">
-        <p>lorem ipsum</p>
+        <p class="georgia">lorem ipsum</p>
     </footer>
 </body>
 </html>

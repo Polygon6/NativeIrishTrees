@@ -3,12 +3,13 @@ C1 - #008A00 - Green
 C2 - #C75300 - Orange
 */
 
-body {
+body{
     margin: 0px;
 }
 
 /* id selectors */
 
+/* none exist yet */
 
 /* misc classes */
 
@@ -24,16 +25,35 @@ body {
     text-align: center;
 }
 
+.inline{
+    display: inline;
+}
+
 /* classes for specific items */
 
-.homeArticle {
+.homeArticle{
     margin: 12px;
     padding: 12px;
 
     border: 1px solid black;
 }
 
-.bar {
+.bar{
     background-color: #008A00;
     padding: 12px 22px;
+}
+
+.formLabel{
+    display: inline-block;
+    width: 50%;
+    text-align: right;
+    margin-bottom: 6px;
+}
+
+.formSpacer{
+    display: inline-block;
+    width: 50%;
+    text-align: right;
+    margin-bottom: 6px;
+    margin-top: 6px;
 }
