@@ -1,7 +1,10 @@
-/*
-C1 - #008A00 - Green
-C2 - #C75300 - Orange
-*/
+:root{
+    --brand-green: #008A00;
+    --brand-orange: #C75300;
+
+    --generic-black: #000000;
+    --generic-white: #FFFFFF;
+}
 
 body{
     margin: 0px;
@@ -9,7 +12,12 @@ body{
 
 /* id selectors */
 
-/* none exist yet */
+#homeMissionStatement{
+    margin: 12px;
+    padding: 12px;
+
+    border: 1px solid var(--generic-black);
+}
 
 /* misc classes */
 
@@ -31,15 +39,22 @@ body{
 
 /* classes for specific items */
 
-.homeArticle{
+.homeContentArticle{
     margin: 12px;
     padding: 12px;
 
-    border: 1px solid black;
+    border: 1px solid var(--generic-black);
+}
+
+.aboutUsArticle{
+    margin: 12px;
+    padding: 12px;
+
+    border: 1px solid var(--generic-black);
 }
 
 .bar{
-    background-color: #008A00;
+    background-color: var(--brand-green);
     padding: 12px 22px;
 }
 
