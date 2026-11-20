@@ -54,6 +54,31 @@ body{
 
 /* classes for specific items */
 
+.genericTable{
+    border: 1px solid var(--brand-orange);
+    border-collapse: collapse;
+
+    width: 100%;
+}
+
+.genericTable td{
+    border: 1px solid var(--brand-orange);
+}
+
+.clear{
+    clear: both;
+}
+
+.triple{
+    display: inline-block;
+    width: 30%;
+    margin: 1%, 0px;
+}
+
+.tripleSection{
+    text-align: center;
+}
+
 .homeContentArticle{
     margin: 12px;
     padding: 12px;
