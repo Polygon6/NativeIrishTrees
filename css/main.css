@@ -16,7 +16,7 @@ body{
     margin: 12px;
     padding: 12px;
 
-    border: 1px solid var(--generic-black);
+    border: 2px solid var(--brand-orange);
 }
 
 /* misc classes */
@@ -51,14 +51,14 @@ body{
     margin: 12px;
     padding: 12px;
 
-    border: 1px solid var(--generic-black);
+    border: 2px solid var(--brand-orange);
 }
 
 .aboutUsArticle{
     margin: 12px;
     padding: 12px;
 
-    border: 1px solid var(--generic-black);
+    border: 2px solid var(--brand-orange);
 }
 
 .bar{
