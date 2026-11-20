@@ -37,6 +37,14 @@ body{
     display: inline;
 }
 
+.floatRight{
+    float: right;
+}
+
+.floatLeft{
+    float: left;
+}
+
 /* classes for specific items */
 
 .homeContentArticle{
