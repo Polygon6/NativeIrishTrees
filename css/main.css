@@ -19,6 +19,13 @@ body{
     border: 2px solid var(--brand-orange);
 }
 
+#donationForm{
+    margin: 12px;
+    padding: 12px;
+
+    border: 2px solid var(--brand-orange);
+}
+
 /* misc classes */
 
 .georgia{
