@@ -65,14 +65,23 @@ body{
     border: 1px solid var(--brand-orange);
 }
 
+.infoHeading{
+    margin: 0px;
+
+    font-weight: bold;
+    text-decoration: underline;
+}
+
 .clear{
     clear: both;
 }
 
 .triple{
     display: inline-block;
+    vertical-align: top;
+
     width: 30%;
-    margin: 1%, 0px;
+    margin: 1%;
 }
 
 .tripleSection{
