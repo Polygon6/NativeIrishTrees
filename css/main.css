@@ -4,6 +4,11 @@
 
     --generic-black: #000000;
     --generic-white: #FFFFFF;
+
+    --x-margin: clamp(0.01rem, 1vmin, 0.2rem);
+
+    --smlTextFontSize: clamp(1rem, 2vmin, 1.2rem);
+    --smlTextMargin: clamp(0.01rem, 1vmin, 0.2rem) var(--x-margin);
 }
 
 body{
@@ -27,18 +32,6 @@ body{
 }
 
 /* misc classes */
-
-.georgia{
-    font-family: georgia, serif;
-}
-
-.garamond{
-    font-family: garamond, georgia, serif;
-}
-
-.centred{
-    text-align: center;
-}
 
 .inline{
     display: inline;
@@ -88,6 +81,18 @@ body{
     text-align: center;
 }
 
+.contentArticle{
+    margin: 12px;
+    padding: 12px;
+
+    border: 2px solid var(--brand-orange);
+}
+
+.contentArticle *{
+    font-size: var(--smlTextFontSize);
+    margin: var(--smlTextMargin);
+}
+
 .homeContentArticle{
     margin: 12px;
     padding: 12px;
@@ -120,4 +125,33 @@ body{
     text-align: right;
     margin-bottom: 6px;
     margin-top: 6px;
+}
+
+/* text classes */
+
+.georgia{
+    font-family: georgia, serif;
+}
+
+.garamond{
+    font-family: garamond, georgia, serif;
+}
+
+.centred{
+    text-align: center;
+}
+
+.bigText{
+    font-size: clamp(1.6rem, 5vmin, 2.8rem);
+    margin: clamp(0.05rem, 1vmin, 0.8rem) var(--x-margin);
+}
+
+.midText{
+    font-size: 1rem;
+    margin: 6px var(--x-margin);
+}
+
+.smlText{
+    font-size: var(--smlTextFontSize);
+    margin: var(--smlTextMargin);
 }
