@@ -89,22 +89,12 @@ body{
 }
 
 .contentArticle *{
+    /*Making it default to .smlText for all content article elements*/
     font-size: var(--smlTextFontSize);
     margin: var(--smlTextMargin);
-}
 
-.homeContentArticle{
-    margin: 12px;
-    padding: 12px;
-
-    border: 2px solid var(--brand-orange);
-}
-
-.aboutUsArticle{
-    margin: 12px;
-    padding: 12px;
-
-    border: 2px solid var(--brand-orange);
+    /*Making it default to .georgia for all content article elements*/
+    font-family: georgia, serif;
 }
 
 .bar{
@@ -147,8 +137,8 @@ body{
 }
 
 .midText{
-    font-size: 1rem;
-    margin: 6px var(--x-margin);
+    font-size: clamp(1.3rem, 3vmin, 2rem);
+    margin: clamp(0.09rem, 1.2vmin, 0.3rem) var(--x-margin);
 }
 
 .smlText{
