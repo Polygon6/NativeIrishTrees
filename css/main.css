@@ -69,16 +69,16 @@ body{
     clear: both;
 }
 
+.tripleSection{
+    text-align: center;
+}
+
 .triple{
     display: inline-block;
     vertical-align: top;
 
     width: 30%;
     margin: 1%;
-}
-
-.tripleSection{
-    text-align: center;
 }
 
 .contentArticle{
