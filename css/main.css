@@ -112,7 +112,7 @@
 
 .bar{
     background-color: var(--brand-green);
-    padding: 8px 12px;
+    padding: 4px 12px;
 }
 
 .bar p{
@@ -121,7 +121,7 @@
 }
 
 .barImg{
-    height: clamp(2rem, 5vmin, 2.8rem);
+    height: clamp(2.4rem, 6vmin, 3.2rem);
 }
 
 .formLabel{
