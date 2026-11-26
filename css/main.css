@@ -4,6 +4,7 @@
 
     --generic-black: #000000;
     --generic-white: #FFFFFF;
+    --generic-red: #FF0000;
 
     --x-margin: clamp(0.01rem, 1vmin, 0.2rem);
 
@@ -136,6 +137,14 @@
     text-align: right;
     margin-bottom: 6px;
     margin-top: 6px;
+}
+
+.notice{
+    border: 5px dashed var(--generic-red);
+}
+
+.notice *{
+    text-align: center;
 }
 
 /* text classes */
