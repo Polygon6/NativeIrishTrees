@@ -5,10 +5,19 @@
     <title>Native Irish Trees</title>
     <link rel="stylesheet" type="text/css" href="css/main.css">
 </head>
-<body>
+<body class="marginless">
     <nav class="bar">
-        <a class="georgia midText" href="index.html">Home</a>
-        <a class="georgia midText" href="html/about_us.html">About Us</a>
+        <!-- logo taken from https://www.svgrepo.com/svg/489188/tree, edited by me on svgrepo to use the website's shade of orange -->
+        <source srcset="images/svg/logo.svg" type="image/svg">
+        <img src="images/other/logo.png" class="barImg" alt="The logo; a simple tree icon.">
+
+        <p class="georgia midText inline">
+                                                        <span class="orange">|</span>
+            <a href="index.html">Home</a>               <span class="orange">|</span>
+            <a href="html/about_us.html">About Us</a>   <span class="orange">|</span>
+            <a href="html/list.html">Index</a>          <span class="orange">|</span>
+            <a href="html/gallery.html">Gallery</a>
+        </p>
     </nav>
 
     <main>
@@ -28,14 +37,14 @@
             </section>
         </article>
 
-        <header> <h2 class="centred bigText">Trees That Might Be In A Park Near You</h2> </header>
+        <header> <h2 class="centred bigText garamond">Trees That Might Be In A Park Near You</h2> </header>
 
         <article class="contentArticle">
             <figure class="floatRight">
                 <picture>
                     <source srcset="images/avif/bird_cherry.avif" type="image/avif">
                     <source srcset="images/webp/bird_cherry.webp" type="image/webp">
-                    <img src="images/other/bird_cherry.jpg" alt="A flowering bird cherry branch with large white flowers and large leaves.">
+                    <img src="images/other/bird_cherry.jpg" alt="A flowering bird cherry branch with large white flowers and large leaves." class="homeImg">
                 </picture>
                 <figcaption class="centred garamond">A flowering bird cherry.</figcaption>
             </figure>
@@ -64,7 +73,7 @@
                 </p>
             </section>
 
-            <section class="tripleSection">
+            <section class="containInline">
                 <div class="clear"></div>
 
                 <div class="triple">
@@ -116,7 +125,7 @@
                 <picture>
                     <source srcset="images/avif/yew.avif" type="image/avif">
                     <source srcset="images/webp/yew.webp" type="image/webp">
-                    <img src="images/other/yew.jpg" alt="A close-up of a yew branch, showing a single red aril and two developing arils.">
+                    <img src="images/other/yew.jpg" alt="A close-up of a yew branch, showing a single red aril and two developing arils." class="homeImg">
                 </picture>
                 <figcaption class="centred garamond">A yew aril on a small branch.</figcaption>
             </figure>
@@ -150,7 +159,7 @@
                 </p>
             </section>
 
-            <section class="tripleSection">
+            <section class="containInline">
                 <div class="clear"></div>
 
                 <div class="triple">
@@ -200,7 +209,7 @@
                 <picture>
                     <source srcset="images/avif/sessile_oak.avif" type="image/avif">
                     <source srcset="images/webp/sessile_oak.webp" type="image/webp">
-                    <img src="images/other/sessile_oak.jpg" alt="A large and mature sessile oak growing next to a road in clear summer weather.">
+                    <img src="images/other/sessile_oak.jpg" alt="A large and mature sessile oak growing next to a road in clear summer weather." class="homeImg">
                 </picture>
                 <figcaption class="centred garamond">A mature sessile oak tree.</figcaption>
             </figure>
@@ -281,7 +290,10 @@
     </main>
 
     <footer class="bar">
-        <a class="georgia midText" href="index.html">Return To Top</a>
+        <p class="georgia midText">
+            <a href="index.html">Return To Top</a> <span class="orange">|</span>
+            <a href="html/sitemap.html">See sitemap</a>
+        </p>
     </footer>
 </body>
 </html>

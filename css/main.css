@@ -11,10 +11,6 @@
     --smlTextMargin: clamp(0.01rem, 1vmin, 0.2rem) var(--x-margin);
 }
 
-body{
-    margin: 0px;
-}
-
 /* id selectors */
 
 #homeMissionStatement{
@@ -37,6 +33,10 @@ body{
     display: inline;
 }
 
+.marginless{
+    margin: 0px;
+}
+
 .floatRight{
     float: right;
 }
@@ -45,7 +45,19 @@ body{
     float: left;
 }
 
+.green{
+    color: var(--brand-green);
+}
+
+.orange{
+    color: var(--brand-orange);
+}
+
 /* classes for specific items */
+
+.homeImg{
+    width: 32vw;
+}
 
 .genericTable{
     border: 1px solid var(--brand-orange);
@@ -99,7 +111,16 @@ body{
 
 .bar{
     background-color: var(--brand-green);
-    padding: 12px 22px;
+    padding: 8px 12px;
+}
+
+.bar p{
+    display: inline-block;
+    vertical-align: center;
+}
+
+.barImg{
+    height: clamp(2rem, 5vmin, 2.8rem);
 }
 
 .formLabel{
