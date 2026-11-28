@@ -6,10 +6,10 @@
     --generic-white: #FFFFFF;
     --generic-red: #FF0000;
 
-    --x-margin: clamp(0.01rem, 1vmin, 0.2rem);
+    --x-margin: clamp(0.01rem, 0.6vmin, 0.4rem);
 
     --smlTextFontSize: clamp(1rem, 2vmin, 1.2rem);
-    --smlTextMargin: clamp(0.01rem, 1vmin, 0.2rem) var(--x-margin);
+    --smlTextMargin: clamp(0.6rem, 1vmin, 1rem) var(--x-margin);
 }
 
 /* id selectors */
@@ -71,13 +71,6 @@
     border: 1px solid var(--brand-orange);
 }
 
-.infoHeading{
-    margin: 0px;
-
-    font-weight: bold;
-    text-decoration: underline;
-}
-
 .clear{
     clear: both;
 }
@@ -86,12 +79,17 @@
     text-align: center;
 }
 
-.triple{
+.tripleSection .triple{
     display: inline-block;
     vertical-align: top;
 
     width: 30%;
-    margin: 1%;
+    margin: 0px;
+    padding: 0px;
+}
+
+.tripleSection .triple ul{
+    padding: 0px 8vw;
 }
 
 .contentArticle{
@@ -110,6 +108,10 @@
     font-family: georgia, serif;
 }
 
+.contentArticle p{
+    text-align: justify;
+}
+
 .bar{
     background-color: var(--brand-green);
     padding: 4px 12px;
@@ -118,6 +120,16 @@
 .bar p{
     display: inline-block;
     vertical-align: center;
+}
+
+.bar p a{
+    color: var(--generic-black);
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.bar p a:hover{
+    text-decoration: underline;
 }
 
 .barImg{
@@ -174,4 +186,19 @@
 .smlText{
     font-size: var(--smlTextFontSize);
     margin: var(--smlTextMargin);
+}
+
+.list li{
+    font-size: var(--smlTextFontSize);
+    margin: clamp(0.01rem, 0.5vmin, 0.5rem) var(--x-margin);
+
+    text-align: left;
+}
+
+.contentArticle .infoHeading{
+    margin: 0px;
+
+    font-weight: bold;
+    text-decoration: underline;
+    text-align: center;
 }
