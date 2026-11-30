@@ -42,7 +42,7 @@
                 about over 600 native Irish trees and it is our vision to motivate people to see the outfoors more. We hope to interest people with 
                 straightforward yet detailed articles about Ireland's trees. With global deforestation accelerating global warming we accept donations to both
                 improve our website and reach more people as well as to fund our reforestation initiatives. If you wish to contact us as an organisation to
-                collaboorate with us, <a href="mailto:business@NativeIrishTrees.com">email us here.</a>
+                collaborate with us, <a href="mailto:business@NativeIrishTrees.com">email us here.</a>
             </p>
         </article>
 
@@ -50,7 +50,7 @@
             <header> <h2 class="garamond midText">How We Stay Afloat</h2> </header>
 
             <p class="georgia">
-                We are ran 100% on government grants and public donations, last year our website was visited over 80,000 times, brining information about
+                We are ran 100% on government grants and public donations, last year our website was visited over 80,000 times, bringing information about
                 Ireland's ecological heritage to countless people. If you believe in our vision, please consider donating to us.
             </p>
         </article>
@@ -60,11 +60,11 @@
         <h2 class="centred garamond midText">Help Our Cause By Donating</h2>
 
         <div class="georgia">
-            <label class="formLabel" for="phone_number">Phone Number: </label>                  <input type="text" name="phone_number" id="phone_number" value="+353 "> <br>
-            <label class="formLabel" for="card_number">Card Number: </label>                    <input type="text" name="card_number" id="card_number"> <br>
-            <label class="formLabel" for="cvc">CVC: </label>                                    <input type="number" name="cvc" id="cvc"> <br>
-            <label class="formLabel" for="expiry_date">Expiry Date: </label>                    <input type="date" name="expiry_date" id="expiry_date"> <br>
-            <label class="formLabel" for="amount">Amount: </label>                              <p class="inline">&euro;</p> <input type="number" name="amount" id="amount"  min="1"> <br>
+            <label class="formLabel" for="phone_number">Phone Number: </label>                  <input type="text" name="phone_number" id="phone_number" value="+353 " class="standardCDonateInput"> <br>
+            <label class="formLabel" for="card_number">Card Number: </label>                    <input type="text" name="card_number" id="card_number" class="standardCDonateInput"> <br>
+            <label class="formLabel" for="cvc">CVC: </label>                                    <input type="number" name="cvc" id="cvc" min="100" max="9999" class="standardCDonateInput"> <br>
+            <label class="formLabel" for="expiry_date">Expiry Date: </label>                    <input type="date" name="expiry_date" id="expiry_date" class="standardCDonateInput"> <br>
+            <label class="formLabel" for="amount">Amount: </label>                              <p class="inline" id="amountPrefix">&euro;</p> <input type="number" name="amount" id="amount"  min="1"> <br>
             <label class="formLabel" for="updates">Recieve monthly updates about us: </label>   <input type="checkbox" name="updates" id="updates"> <br>
 
             <p class="formSpacer">Card Type: </p>                                               <input type="radio" name="cardType" id="cardType"> <label for="cardType">Visa</label> <br>
@@ -78,8 +78,8 @@
                 <option>Other</option>
             </select> <br>
 
-            <label class="formLabel" for="message">(Optional) Leave us a message about features we could implement: </label>
-            <input type="text" name="message" id="message"> <br>
+            <label class="formLabel" for="message" id="messageLabel">(Optional) Leave us a message about features we could implement: </label>
+            <textarea name="message" id="message" class="standardCDonateInput" rows="4"></textarea> <br>
 
             <br>
             <div class="centred"> <input type="reset" value="Cancle" id="cancle"> <input type="submit" value="Donate" id="donate"> </div>

@@ -12,7 +12,7 @@
     --smlTextMargin: clamp(0.6rem, 1vmin, 1rem) var(--x-margin);
 }
 
-/* id selectors */
+/* general id selectors */
 
 #homeMissionStatement{
     margin: 12px;
@@ -21,11 +21,32 @@
     border: 2px solid var(--brand-orange);
 }
 
+/* id selectors for form */
+
 #donationForm{
     margin: 12px;
     padding: 12px;
 
     border: 2px solid var(--brand-orange);
+
+    background-image: url(../images/svg/donate.svg); /* taken from https://www.svgrepo.com/svg/325112/donate and modified by me on svgrepo to have 10% line thickness */
+    background-repeat: no-repeat;
+    background-position: 1% 10%;
+    background-size: 18vw;
+}
+
+#amount{
+    width: calc(35vw - 15px);
+    margin: 0px;
+}
+
+#amountPrefix{
+    text-align: center;
+    width: 8px;
+}
+
+#messageLabel{
+    vertical-align: top;
 }
 
 /* misc classes */
@@ -54,7 +75,15 @@
     color: var(--brand-orange);
 }
 
-/* classes for specific items */
+/* classes and descendance selectors for specific items */
+
+#donationForm *{
+    margin: 5px 0px;
+}
+
+.standardCDonateInput{
+    width: 35vw;
+}
 
 .homeImg{
     width: 32vw;
