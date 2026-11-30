@@ -79,7 +79,15 @@
     color: var(--brand-orange);
 }
 
+.centred{
+    text-align: center;
+}
+
 /* classes and descendance selectors for specific items */
+
+.spacer{
+    height: 600px;
+}
 
 #donationForm *{
     margin: 5px 0px;
@@ -123,6 +131,15 @@
 
 .tripleSection .triple ul{
     padding: 0px 8vw;
+}
+
+.remark{
+    text-align: center;
+
+    margin: 12px;
+    padding: 12px;
+
+    border: 2px solid var(--brand-orange);
 }
 
 .contentArticle{
@@ -202,9 +219,7 @@
     font-family: garamond, georgia, serif;
 }
 
-.centred{
-    text-align: center;
-}
+
 
 .bigText{
     font-size: clamp(1.6rem, 5vmin, 2.8rem);
