@@ -1,0 +1,15 @@
+--- Images ---
+
+bird_cherry - https://en.wikipedia.org/wiki/Prunus_padus
+yew         - https://en.wikipedia.org/wiki/Taxus_baccata
+sessile_oak - https://en.wikipedia.org/wiki/Quercus_petraea
+(all of the above were downloaded as jpg and then converted to avif and webp as well)
+
+donate.svg  - https://www.svgrepo.com/svg/325112/donate (modified by me on svgrepo to have 10% line thickness)
+logo.svg    - https://www.svgrepo.com/svg/481096/tree-4
+
+--- Text ---
+
+bird_cherry - https://en.wikipedia.org/wiki/Prunus_padus
+yew         - https://en.wikipedia.org/wiki/Taxus_baccata
+sessile_oak - https://en.wikipedia.org/wiki/Quercus_petraea
