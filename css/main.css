@@ -45,6 +45,10 @@
     width: 8px;
 }
 
+#message{
+    resize: none;
+}
+
 #messageLabel{
     vertical-align: top;
 }
