@@ -85,6 +85,26 @@
 
 /* classes and descendance selectors for specific items */
 
+.galleryContainer{
+    text-align: center;
+}
+
+.galleryFig{
+    width: 28vw;
+
+    margin: 1vw;
+    padding: 12px;
+
+    display: inline-block;
+    vertical-align: top;
+
+    border: 2px solid var(--brand-orange);
+}
+
+.galleryImg{
+    width: 100%;
+}
+
 .spacer{
     height: 600px;
 }
