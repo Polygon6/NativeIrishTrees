@@ -21,6 +21,29 @@
     border: 2px solid var(--brand-orange);
 }
 
+#indexList{
+    list-style-type: upper-alpha;
+}
+
+#indexList ul{
+    list-style-type: square;
+}
+
+#searchBox{
+    margin: 24px;
+    padding: 18px;
+
+    border: 2px solid var(--brand-orange);
+}
+
+#searchBar{
+    width: 80%;
+}
+
+#searchEnter{
+    width: 15%;
+}
+
 /* id selectors for form */
 
 #donationForm{
