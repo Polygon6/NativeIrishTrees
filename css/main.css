@@ -23,6 +23,7 @@
 
 #indexList{
     list-style-type: upper-alpha;
+    margin-left: 2vw;
 }
 
 #indexList ul{
@@ -42,6 +43,10 @@
 
 #searchEnter{
     width: 15%;
+}
+
+#searchBox .midText p{
+    margin: 0px;
 }
 
 /* id selectors for form */
@@ -108,6 +113,15 @@
 
 /* classes and descendance selectors for specific items */
 
+.indexEntry{
+    display: inline-block;
+    width: clamp(180px, 20vw, 300px);
+}
+
+.indexEntryDate{ /* just using the .inline class for this might be enough but I will have a dedicated class for expandability */
+    display: inline-block;
+}
+
 .treeMain{
     display: inline-block;
     vertical-align: top;
@@ -148,7 +162,7 @@
     border: 2px solid var(--brand-orange);
 }
 
-.inlineContainer{ /* this could be also used to replace .tripleSection ,refactor later */
+.inlineContainer{
     text-align: center;
 }
 
@@ -191,6 +205,10 @@
     width: 100%;
 }
 
+.contentArticle .genericTable{
+    margin: 0px;
+}
+
 .genericTable td{
     border: 1px solid var(--brand-orange);
 }
@@ -211,11 +229,7 @@
     clear: both;
 }
 
-.tripleSection{
-    text-align: center;
-}
-
-.tripleSection .triple{
+.inlineContainer .triple{
     display: inline-block;
     vertical-align: top;
 
@@ -224,7 +238,7 @@
     padding: 0px;
 }
 
-.tripleSection .triple ul{
+.inlineContainer .triple ul{
     padding: 0px 8vw;
 }
 
@@ -296,7 +310,7 @@
     margin-top: 6px;
 }
 
-.notice{
+.notice{ /* a bad name */
     border: 5px dashed var(--generic-red);
 }
 
