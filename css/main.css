@@ -108,6 +108,34 @@
 
 /* classes and descendance selectors for specific items */
 
+.treeMain{
+    display: inline-block;
+    vertical-align: top;
+
+    width: 64vw;
+    margin: 6px;
+    padding: 1vw;
+
+    text-align: justify;
+}
+
+.treeSide{
+    display: inline-block;
+    vertical-align: top;
+
+    width: 28vw;
+    margin: 24px 0px;
+    padding: 1vw;
+
+    border-left: 2px solid var(--brand-orange);
+
+    text-align: justify;
+}
+
+.treeImg{
+    width: 100%;
+}
+
 .linkBox{
     width: 12vw;
 
@@ -165,6 +193,18 @@
 
 .genericTable td{
     border: 1px solid var(--brand-orange);
+}
+
+.treeTable{
+    margin-bottom: 12px;
+}
+
+.treeTable td{
+    padding: 0.6vw 1vw;
+}
+
+.treeTable th{
+    padding: 0.8vw;
 }
 
 .clear{
@@ -296,10 +336,31 @@
     text-align: left;
 }
 
+.listSpecial{
+    list-style-image: url(../images/svg/ie.svg); /* taken from https://www.svgrepo.com/svg/401658/flag-for-ireland and modified by me on svgrepo to be 16px in size */
+}
+
 .contentArticle .infoHeading{
     margin: 0px;
 
     font-weight: bold;
     text-decoration: underline;
     text-align: center;
+}
+
+.treeSide .treeTable .infoHeading{
+    margin: 0px;
+
+    font-weight: bold;
+    text-decoration: underline;
+    text-align: center;
+}
+
+.treeSide .infoHeading{
+    margin: 0px;
+    margin-left: 12px;
+
+    font-weight: bold;
+    text-decoration: underline;
+    text-align: left;
 }

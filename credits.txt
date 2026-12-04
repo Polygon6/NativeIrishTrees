@@ -7,6 +7,7 @@ sessile_oak - https://en.wikipedia.org/wiki/Quercus_petraea
 
 donate.svg  - https://www.svgrepo.com/svg/325112/donate (modified by me on svgrepo to have 10% line thickness)
 logo.svg    - https://www.svgrepo.com/svg/481096/tree-4
+ie.svg      - https://www.svgrepo.com/svg/401658/flag-for-ireland (modified by me on svgrepo to be 16px in size)
 
 --- Text ---
 
